@@ -2,6 +2,8 @@
 Pipeline: Korean receipt image, Azure Computer Vision OCR, LLM structuring to JSON, load into MySQL.
 Portfolio repo; no license granted.
 
+Execution: LOCAL
+
 ## Layout
 - `step1_ocr.py`: OCR text from `receipts/sample.jpg`. `step2_llm.py`: OCR text to structured JSON.
 - `step3_db.py`: load results into MySQL. `test_db_connection.py`: DB connectivity check.
