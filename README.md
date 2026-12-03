@@ -1,6 +1,6 @@
 # Receipt Ledger
 
-한국어 영수증 이미지를 OCR로 읽고, LLM으로 구조화한 뒤 MySQL에 적재하는 파이프라인입니다.
+한국어 영수증 사진을 OCR로 읽고, LLM으로 JSON 형태로 정리해 MySQL에 저장합니다. 단계마다 스크립트가 따로 있고, 아직 한 번에 이어서 실행되지는 않습니다.
 
 ## License
 
@@ -20,5 +20,5 @@ No license is granted for use, copying, modification, or distribution of this co
 pip install -r requirements.txt
 ```
 
-`OPENAI_API_KEY`, `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` 을
-`.env` 에 설정하세요. `.env` 는 커밋되지 않습니다.
+`COMPUTER_VISION_KEY`, `COMPUTER_VISION_ENDPOINT`, `OPENAI_API_KEY`, `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`을
+`.env`에 설정하세요. `.env`는 커밋하지 않습니다.
